@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Virtual env
+.venv/
+venv/
+
+# OS / IDE
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Outputs / artifacts
+outputs/
+*.pt
+*.pth
+*.npy
+*.png
+
+# Data (không up raw data)
+data/
+
