@@ -61,19 +61,19 @@ Auto_classification_project/
 
 ## 4. Environment Setup
 
-### 4.1 Create and activate virtual environment (Windows)
+### 4.1. Create and activate virtual environment (Windows)
 
 powershell
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 
-### 4.2 Install dependencies
+### 4.2. Install dependencies
 
 pip install -r requirements.txt
 
 ---
 
-## 5 How to Run Training
+## 5. How to Run Training
 
 From the project root directory:
 powershell
@@ -87,7 +87,7 @@ The training script will:
 
 ---
 
-## 6 Outputs
+## 6. Outputs
 
 After training, the following outputs are generated:
 
@@ -110,7 +110,7 @@ Evaluation metrics include:
 
 ---
 
-## 7 Evaluation Strategy
+## 7. Evaluation Strategy
 
 - Window-level classification using fixed-length overlapping windows
 - Patient-level aggregation by averaging predicted probabilities across windows
@@ -118,7 +118,7 @@ Evaluation metrics include:
 
 ---
 
-## 8 Technologies Used
+## 8. Technologies Used
 
 - Python 3.12
 - PyTorch
@@ -129,7 +129,7 @@ Evaluation metrics include:
 
 ---
 
-## 9 Notes
+## 9. Notes
 
 - The project is designed for CPU execution by default
 - GPU acceleration is automatically used if CUDA is available
